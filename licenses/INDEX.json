@@ -1,0 +1,186 @@
+[
+  {
+    "package": "PySide6_Essentials",
+    "version": "6.12.0",
+    "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+    "project_urls": [
+      "Homepage, https://pyside.org",
+      "Documentation, https://doc.qt.io/qtforpython",
+      "Repository, https://code.qt.io/cgit/pyside/pyside-setup.git/",
+      "Changelog, https://code.qt.io/cgit/pyside/pyside-setup.git/tree/doc/changelogs",
+      "Tracker, https://qt-project.atlassian.net/browse/PYSIDE"
+    ],
+    "files": [
+      "licenses/PySide6-Essentials/licenses/LicenseRef-Qt-Commercial.txt"
+    ]
+  },
+  {
+    "package": "shiboken6",
+    "version": "6.12.0",
+    "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+    "project_urls": [
+      "Homepage, https://pyside.org",
+      "Documentation, https://doc.qt.io/qtforpython",
+      "Repository, https://code.qt.io/cgit/pyside/pyside-setup.git/",
+      "Changelog, https://code.qt.io/cgit/pyside/pyside-setup.git/tree/doc/changelogs",
+      "Tracker, https://qt-project.atlassian.net/browse/PYSIDE"
+    ],
+    "files": [
+      "licenses/shiboken6/licenses/LicenseRef-Qt-Commercial.txt"
+    ]
+  },
+  {
+    "package": "PyNaCl",
+    "version": "1.6.2",
+    "license": "Apache-2.0",
+    "project_urls": [
+      "Homepage, https://github.com/pyca/pynacl",
+      "Bug Tracker, https://github.com/pyca/pynacl/issues",
+      "Documentation, https://pynacl.readthedocs.io"
+    ],
+    "files": [
+      "licenses/PyNaCl/licenses/LICENSE",
+      "licenses/PyNaCl/licenses/licenses/LICENSE.libsodium.txt"
+    ]
+  },
+  {
+    "package": "cryptography",
+    "version": "50.0.2",
+    "license": "Apache-2.0 OR BSD-3-Clause",
+    "project_urls": [
+      "changelog, https://cryptography.io/en/latest/changelog/",
+      "documentation, https://cryptography.io/",
+      "homepage, https://github.com/pyca/cryptography",
+      "issues, https://github.com/pyca/cryptography/issues",
+      "source, https://github.com/pyca/cryptography/"
+    ],
+    "files": [
+      "licenses/cryptography/licenses/LICENSE",
+      "licenses/cryptography/licenses/LICENSE.APACHE",
+      "licenses/cryptography/licenses/LICENSE.BSD"
+    ]
+  },
+  {
+    "package": "qrcode",
+    "version": "8.2",
+    "license": "BSD",
+    "project_urls": [],
+    "files": [
+      "licenses/qrcode/LICENSE"
+    ]
+  },
+  {
+    "package": "pillow",
+    "version": "13.0.0",
+    "license": "MIT-CMU",
+    "project_urls": [
+      "Release notes, https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+      "Changelog, https://github.com/python-pillow/Pillow/releases",
+      "Documentation, https://pillow.readthedocs.io",
+      "Funding, https://tidelift.com/lifter/search/pypi/pillow",
+      "Homepage, https://python-pillow.org",
+      "Mastodon, https://fosstodon.org/@pillow",
+      "Security, https://pillow.readthedocs.io/en/stable/handbook/security.html",
+      "Source, https://github.com/python-pillow/Pillow"
+    ],
+    "files": [
+      "licenses/pillow/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "zxing-cpp",
+    "version": "3.1.1",
+    "license": "Apache-2.0",
+    "project_urls": [
+      "Homepage, https://github.com/zxing-cpp/zxing-cpp",
+      "Repository, https://github.com/zxing-cpp/zxing-cpp.git",
+      "Issues, https://github.com/zxing-cpp/zxing-cpp/issues"
+    ],
+    "files": [
+      "licenses/zxing-cpp/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "opencv-python-headless",
+    "version": "5.0.0.93",
+    "license": "Apache 2.0",
+    "project_urls": [],
+    "files": [
+      "licenses/opencv-python-headless/LICENSE-3RD-PARTY.txt",
+      "licenses/opencv-python-headless/LICENSE.txt"
+    ]
+  },
+  {
+    "package": "numpy",
+    "version": "2.5.4",
+    "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+    "project_urls": [
+      "homepage, https://numpy.org",
+      "documentation, https://numpy.org/doc/",
+      "source, https://github.com/numpy/numpy",
+      "download, https://pypi.org/project/numpy/#files",
+      "tracker, https://github.com/numpy/numpy/issues",
+      "release notes, https://numpy.org/doc/stable/release"
+    ],
+    "files": [
+      "licenses/numpy/licenses/LICENSE.txt",
+      "licenses/numpy/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+      "licenses/numpy/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+      "licenses/numpy/licenses/numpy/_core/src/highway/LICENSE",
+      "licenses/numpy/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+      "licenses/numpy/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "licenses/numpy/licenses/numpy/_core/src/umath/svml/LICENSE",
+      "licenses/numpy/licenses/numpy/fft/pocketfft/LICENSE.md",
+      "licenses/numpy/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+      "licenses/numpy/licenses/numpy/ma/LICENSE",
+      "licenses/numpy/licenses/numpy/random/LICENSE.md",
+      "licenses/numpy/licenses/numpy/random/src/distributions/LICENSE.md",
+      "licenses/numpy/licenses/numpy/random/src/mt19937/LICENSE.md",
+      "licenses/numpy/licenses/numpy/random/src/pcg64/LICENSE.md",
+      "licenses/numpy/licenses/numpy/random/src/philox/LICENSE.md",
+      "licenses/numpy/licenses/numpy/random/src/sfc64/LICENSE.md",
+      "licenses/numpy/licenses/numpy/random/src/splitmix64/LICENSE.md"
+    ]
+  },
+  {
+    "package": "cffi",
+    "version": "2.1.1",
+    "license": "MIT-0",
+    "project_urls": [
+      "Documentation, https://cffi.readthedocs.io/",
+      "Changelog, https://cffi.readthedocs.io/en/latest/whatsnew.html",
+      "Download, https://github.com/python-cffi/cffi/releases",
+      "Contact, https://groups.google.com/forum/#!forum/python-cffi",
+      "Source Code, https://github.com/python-cffi/cffi",
+      "Issue Tracker, https://github.com/python-cffi/cffi/issues"
+    ],
+    "files": [
+      "licenses/cffi/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "pycparser",
+    "version": "3.11",
+    "license": "BSD-3-Clause",
+    "project_urls": [
+      "Homepage, https://github.com/eliben/pycparser"
+    ],
+    "files": [
+      "licenses/pycparser/licenses/LICENSE"
+    ]
+  },
+  {
+    "package": "pyinstaller",
+    "version": "6.22.3",
+    "license": "GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)",
+    "project_urls": [
+      "Homepage, https://pyinstaller.org",
+      "Documentation, https://pyinstaller.org",
+      "Source Code, https://github.com/pyinstaller/pyinstaller",
+      "Release Notes, https://pyinstaller.org/en/stable/CHANGES.html"
+    ],
+    "files": [
+      "licenses/PyInstaller/licenses/COPYING.txt"
+    ]
+  }
+]

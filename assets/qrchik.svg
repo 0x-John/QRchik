@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><linearGradient id="down" x1="0.33" y1="0" x2="0.7" y2="1"><stop offset="0.0" stop-color="#FFF8A9"/><stop offset="0.5" stop-color="#FFD642"/><stop offset="1.0" stop-color="#FF9C16"/></linearGradient><linearGradient id="wing" x1="0" y1="0" x2="0.8" y2="1"><stop offset="0.0" stop-color="#FFB924"/><stop offset="1.0" stop-color="#FF7214"/></linearGradient><linearGradient id="bill" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#FFAF28"/><stop offset="1.0" stop-color="#FF5119"/></linearGradient></defs>
+    <path fill="url(#bill)" d="M192 103L241 124Q254 131 239 138L191 157Z"/>
+    <path fill="url(#down)" d="M101 51C80 33 80 7 94 13Q114 18 123 38Q135 5 152 8Q167 13 150 45C195 51 215 89 214 126Q224 188 167 217Q141 232 101 229C53 226 13 183 8 140Q6 122 22 131L46 142C45 100 59 67 101 51Z"/>
+    <path fill="#FFEB85" d="M55 139C56 83 92 48 151 52C94 61 74 86 55 139Z"/>
+    <circle cx="171" cy="106" r="15" fill="#362041"/>
+    <circle cx="175" cy="101" r="4.3" fill="white"/>
+    <path fill="#FF9140" d="M143 134Q143 126 155 126H168Q179 126 179 134Q179 142 168 142H155Q143 142 143 134Z"/>
+    <g transform="rotate(-13 92 157)">
+    <path fill="url(#wing)" d="M56 139Q56 120 76 120H111Q133 120 133 142V166Q133 196 105 196Q56 196 56 139"/>
+    <rect x="73" y="136" height="42" width="43" rx="8" fill="#FFF6BD"/>
+    <rect x="85" y="148" height="18" width="19" rx="3" fill="#FE8C16"/>
+    </g></svg>

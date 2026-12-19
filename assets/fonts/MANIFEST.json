@@ -1,0 +1,30 @@
+[
+  {
+    "file": "InterVariable.ttf",
+    "source": "https://raw.githubusercontent.com/rsms/inter/353b61b9f4430d5f420d56605a6e7993e0941470/docs/font-files/InterVariable.ttf",
+    "sha256": "4989b125924991b90d05b2d16e0e388c48f7d5bb8b30539bbf9c755278d0ccaf",
+    "bytes": 879708,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "LICENSE-Inter.txt",
+    "source": "https://raw.githubusercontent.com/rsms/inter/353b61b9f4430d5f420d56605a6e7993e0941470/LICENSE.txt",
+    "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+    "bytes": 4380,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "JetBrainsMono-Medium.ttf",
+    "source": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/fonts/ttf/JetBrainsMono-Medium.ttf",
+    "sha256": "d16e6dc99672734698d629705f617c79f6eb6040f5113efe3a145204dc988109",
+    "bytes": 270316,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "LICENSE-JetBrainsMono.txt",
+    "source": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/19371302b95d218af43299bce79ddbddd0bc364d/OFL.txt",
+    "sha256": "a76abf002c49097d146e86740a3105a5d00450b1592e820a1109a8c5680cd697",
+    "bytes": 4399,
+    "license": "SIL OFL 1.1"
+  }
+]
